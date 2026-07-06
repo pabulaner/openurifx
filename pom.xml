@@ -15,7 +15,7 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <jfx.version>21</jfx.version>
+    <jfx.version>25</jfx.version>
   </properties>
 
   <repositories>
@@ -90,6 +90,7 @@
             <javaOptions>
               <option>--enable-preview</option>
               <option>-Dfile.encoding=UTF-8</option>
+                <option>-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005</option>
             </javaOptions>
           </configuration>
 

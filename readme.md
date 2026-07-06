@@ -6,7 +6,7 @@ This is a test for a fixed version of the JDK and JFX to support both a native m
 
 First run the setup.sh script to install the JDK and JFX for both the faulty and fixed version.
 
-Then run the test.sh script to actually test all versions.
+Then run the test-error.sh and test-ok.sh to test the erroneous version and the fixed version respectively.
 
 ### Scripts:
 
@@ -18,7 +18,13 @@ Cleans everything.
 
 Clones, builds and installs the JDK and JFX both for the faulty and the fixed version.
 
-#### test.sh
+#### test-error.sh
 
-Tests all versions combined.
+Tests the old jdk and jfx which won't work.
+It should not display any URL.
+
+#### test-ok.sh
+
+Tests the new jdk and jfx which work.
+It should display the url: "openurifx://test"
 

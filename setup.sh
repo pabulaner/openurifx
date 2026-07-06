@@ -95,15 +95,10 @@ build_jfx () {
 # build
 ############################
 
-export JAVA_HOME=$(/usr/libexec/java_home -v 24)
-export JDK_HOME=$(/usr/libexec/java_home -v 24)
+export JAVA_HOME=$(/usr/libexec/java_home -v 24); export JDK_HOME=$(/usr/libexec/java_home -v 24)
 
-build_jdk master main
-build_jdk embedded-event fix
+build_jdk first-url jdk-first-url
 
-export JAVA_HOME=$(/usr/libexec/java_home -v 17)
-export JDK_HOME=$(/usr/libexec/java_home -v 24)
+export JAVA_HOME=$(/usr/libexec/java_home -v 17); export JDK_HOME=$(/usr/libexec/java_home -v 25)
 
-build_jfx master main
-build_jfx embedded-event fix
-
+build_jfx first-url jfx-first-url
